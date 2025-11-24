@@ -1,0 +1,4 @@
+{
+  "name": "Neon Tetris",
+  "description": "A modern, responsive Tetris clone built with React and Tailwind CSS. Features include ghost pieces, hold functionality, level progression, and touch controls."
+}
